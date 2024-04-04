@@ -1,0 +1,1 @@
+Welcome to the seam-take-home wiki! 
